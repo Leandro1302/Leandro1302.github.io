@@ -2,232 +2,61 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Leandro Battistoni — AI MSc Student</title>
-  <meta name="description" content="Portfolio of Leandro Battistoni, AI MSc student and software engineer." />
-
-  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Leandro Battistoni</title>
+  <meta name="description" content="Leandro Battistoni, AI master's student at the University of Bologna and currently an AI research intern at NII in Tokyo." />
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg?v=2" />
+  <script src="assets/js/theme.js"></script>
   <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
 
-  <div class="bg-glow" aria-hidden="true"></div>
-  <div class="bg-grid" aria-hidden="true"></div>
-
-  <header class="navbar">
-    <a href="#top" class="logo">LB<span class="dot">.</span></a>
-
-    <nav class="nav-links" id="nav-links">
-      <a href="#about">About</a>
-      <a href="#experience">Experience</a>
-      <a href="#skills">Skills</a>
-      <a href="projects.html">Projects</a>
-      <a href="#contact">Contact</a>
+  <header class="site-header" id="top">
+    <a class="site-name" href="index.html">Leandro Battistoni</a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="projects.html">Projects</a></li>
+      </ul>
     </nav>
-
-    <a href="#contact" class="btn btn-ghost nav-cta">Get in touch</a>
-
-    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
+    <button class="theme-toggle" type="button" hidden>Night mode</button>
   </header>
 
-  <main>
-    <!-- HERO -->
-    <section class="hero" id="top">
-      <p class="eyebrow reveal">Hi, my name is</p>
-      <h1 class="hero-title reveal">
-        <span class="gradient-text">Leandro Battistoni</span>
-      </h1>
-      <h2 class="hero-subtitle reveal">AI MSc Student &amp; Software Engineer</h2>
-      <p class="hero-text reveal">
-        AI Research Intern at National Institute of Informatics (NII) - Tokyo, Japan
-      </p>
-
-      <div class="hero-actions reveal">
-        <a href="projects.html" class="btn btn-primary">View my projects</a>
-        <a href="#contact" class="btn btn-outline">Get in touch</a>
-      </div>
-
-      <div class="socials reveal">
-        <a href="https://github.com/Leandro1302" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-          <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.39 7.86 10.91.57.1.79-.25.79-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.69-1.28-1.69-1.04-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.07.78 2.15 0 1.55-.01 2.8-.01 3.18 0 .3.21.66.8.55A10.51 10.51 0 0 0 23.5 12c0-6.35-5.15-11.5-11.5-11.5Z"/></svg>
-        </a>
-        <a href="https://linkedin.com/in/leandro-battistoni" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-          <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.03-1.85-3.03-1.86 0-2.15 1.45-2.15 2.94v5.66H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>
-        </a>
-        <a href="mailto:leandrobattistoni@gmail.com" aria-label="Email">
-          <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M2 5.5A2.5 2.5 0 0 1 4.5 3h15A2.5 2.5 0 0 1 22 5.5v13a2.5 2.5 0 0 1-2.5 2.5h-15A2.5 2.5 0 0 1 2 18.5v-13Zm2.2-.5 7.8 6.24L19.8 5H4.2Zm15.8 1.68-7.35 5.88a1 1 0 0 1-1.3 0L4 6.68V18.5c0 .28.22.5.5.5h15a.5.5 0 0 0 .5-.5V6.68Z"/></svg>
-        </a>
-      </div>
-
-      <a href="#about" class="scroll-cue" aria-label="Scroll down">
-        <span></span>
-      </a>
-    </section>
-
-    <!-- ABOUT -->
-    <section class="section" id="about">
-      <h3 class="section-title reveal"><span class="section-index">01.</span> About Me</h3>
-
-      <div class="about-grid">
-        <div class="about-text reveal">
-          <p>
-            I'm an AI student at the University of Bologna, where I also earned
-            my Bachelor's degree in Statistics. Throughout my studies I've always
-            tried to challenge what I was learning with personal projects and
-            hands-on experience, rather than stopping at theory.
-          </p>
-          <p>
-            I spent a semester abroad on an Erasmus exchange in Munich, and I'm
-            an active hackathoner &mdash; I enjoy the pressure of building
-            something real, with a team, against the clock.
-          </p>
-          <p>
-            My interests span Computer Vision, NLP, and High-Performance
-            Computing, and I like working where these fields meet real hardware
-            and real data.
-          </p>
+  <main class="site-main" id="main-content" tabindex="-1">
+    <div class="home-layout">
+      <aside class="profile" aria-label="Profile">
+        <img src="images/lb.jpg" width="1280" height="1280" alt="Portrait of Leandro Battistoni" />
+        <div>
+          <p class="profile-role">AI Research Intern</p>
+          <p class="meta">Currently in Tokyo, Japan</p>
         </div>
+      </aside>
 
-        <div class="about-card reveal">
-          <div class="card-glow" aria-hidden="true"></div>
-          <div class="profile-photo">
-            <img src="images/lb.jpg" alt="Leandro Battistoni" />
-          </div>
-          <ul class="fact-list">
-            <li><span>🎓</span> MSc in Artificial Intelligence</li>
-            <li><span>📊</span> Statistics background</li>
-	    <li><span>🌍</span> Currently in Tokyo, Japan</li>
-            <li><span>📫</span> leandrobattistoni@gmail.com</li>
-          </ul>
-        </div>
-      </div>
-    </section>
+      <section class="about" id="about" aria-labelledby="about-heading">
+        <h1 id="about-heading">About</h1>
+        <p>I hold a <strong>bachelor’s degree in Statistics</strong> and am currently a <strong>master’s student in Artificial Intelligence</strong> at the <strong>University of Bologna</strong>.</p>
+        <p>Last year, I spent an <strong>Erasmus semester</strong> in Munich at <strong>Hochschule München (HM)</strong> in the Computer Science and Mathematics departments. I took courses in <strong>Reinforcement Learning</strong> and <strong>real-world project development</strong>. During my exchange, I also worked as an <strong>Autonomous Systems Engineer</strong> on <strong>TUfast Driverless</strong>, TUM’s Formula Student team.</p>
+        <p>I’m currently in <strong>Tokyo, Japan</strong> as an <strong>AI Research Intern</strong> at the <strong>National Institute of Informatics</strong>. I investigate <strong>foundation models for time series analysis and sensor data</strong>.</p>
+        <p>My research interests include <strong>foundation model architectures</strong>, <strong>high-performance computing</strong>, and <strong>AI inference optimization</strong>.</p>
 
-    <!-- EXPERIENCE -->
-    <section class="section" id="experience">
-      <h3 class="section-title reveal"><span class="section-index">02.</span> Experience</h3>
-
-      <div class="timeline">
-        <article class="timeline-item reveal">
-          <div class="timeline-logo">
-            <img src="images/NII.png" alt="NII logo" />
-          </div>
-          <div class="timeline-content">
-            <div class="timeline-header">
-              <h4>AI Research Intern &mdash; Foundation Models for Signal Data</h4>
-              <span class="timeline-meta">National Institute of Informatics (NII) &middot; Tokyo &middot; Sept 2026 - Present</span>
-            </div>
-            <p class="timeline-summary">Building a Vision Transformer-based foundation model for sensor signal data (accelerometer, gyroscope, ultrasonic), applied to anomaly detection and activity recognition.</p>
-          </div>
-        </article>
-
-        <article class="timeline-item reveal">
-          <div class="timeline-logo">
-            <img src="images/TUFAST.png" alt="TUfast logo" />
-          </div>
-          <div class="timeline-content">
-            <div class="timeline-header">
-              <h4>Autonomous System Engineer</h4>
-              <span class="timeline-meta">TUfast &middot; TUM Formula Student &middot; Munich (Erasmus)</span>
-            </div>
-            <p class="timeline-summary">Built a ROS2 LiDAR perception pipeline for autonomous driving &mdash; cone detection and tracking, plus skidpad localization reaching 90% detection precision.</p>
-          </div>
-        </article>
-
-        <article class="timeline-item reveal">
-          <div class="timeline-logo">
-            <img src="images/SKYEU.png" alt="Hackathon logo" />
-          </div>
-          <div class="timeline-content">
-            <div class="timeline-header">
-              <h4>Autonomous Drone Landing on a Moving Boat</h4>
-              <span class="timeline-meta">Hackathon &middot; Milan &middot; 🥉 3rd place</span>
-            </div>
-            <p class="timeline-summary">Built the full autonomous stack for a UAV landing on a moving boat &mdash; UKF state estimation, ArUco detection, and a multi-phase landing state machine &mdash; in a 12-hour competition.</p>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- SKILLS -->
-    <section class="section" id="skills">
-      <h3 class="section-title reveal"><span class="section-index">03.</span> Skills &amp; Tools</h3>
-
-      <div class="skills-grid reveal">
-        <div class="skill-group">
-          <h4>Languages</h4>
-          <div class="pill-row">
-            <span class="pill">Python</span>
-            <span class="pill">C</span>
-            <span class="pill">C++</span>
-            <span class="pill">SQL</span>
-          </div>
-        </div>
-        <div class="skill-group">
-          <h4>AI / ML</h4>
-          <div class="pill-row">
-            <span class="pill">ROS / ROS2</span>
-            <span class="pill">PyTorch</span>
-            <span class="pill">TensorFlow</span>
-            <span class="pill">Keras</span>
-            <span class="pill">LangChain</span>
-            <span class="pill">scikit-learn</span>
-            <span class="pill">NumPy</span>
-            <span class="pill">matplotlib</span>
-            <span class="pill">OpenCV</span>
-          </div>
-        </div>
-        <div class="skill-group">
-          <h4>Data &amp; Tools</h4>
-          <div class="pill-row">
-            <span class="pill">Git</span>
-	    <span class="pill">OpenMP</span>
-	    <span class="pill">CUDA</span>
-            <span class="pill">MongoDB</span>
-            <span class="pill">MySQL</span>
-            <span class="pill">NoSQL</span>
-            <span class="pill">Streamlit</span>
-            <span class="pill">MiniZinc</span>
-            <span class="pill">Gretl</span>
-            <span class="pill">Prolog</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section class="section contact" id="contact">
-      <h3 class="section-title reveal"><span class="section-index">04.</span> Get In Touch</h3>
-      <p class="reveal">
-        I'm currently open to internships, research collaborations, and interesting
-        projects. My inbox is always open &mdash; feel free to reach out.
-      </p>
-      <a href="mailto:leandrobattistoni@gmail.com" class="btn btn-primary reveal">Say Hello</a>
-    </section>
+        <ul class="text-links">
+          <li id="experience"><a href="experience.html">View experience</a></li>
+          <li id="skills"><a href="experience.html#skills">Skills &amp; tools</a></li>
+          <li><a href="projects.html">Browse projects</a></li>
+        </ul>
+      </section>
+    </div>
   </main>
 
-  <footer class="footer">
-    <div class="socials">
-      <a href="https://github.com/Leandro1302" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-        <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.39 7.86 10.91.57.1.79-.25.79-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.69-1.28-1.69-1.04-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.07.78 2.15 0 1.55-.01 2.8-.01 3.18 0 .3.21.66.8.55A10.51 10.51 0 0 0 23.5 12c0-6.35-5.15-11.5-11.5-11.5Z"/></svg>
-      </a>
-      <a href="https://linkedin.com/in/leandro-battistoni" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-        <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.03-1.85-3.03-1.86 0-2.15 1.45-2.15 2.94v5.66H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>
-      </a>
-      <a href="mailto:leandrobattistoni@gmail.com" aria-label="Email">
-        <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M2 5.5A2.5 2.5 0 0 1 4.5 3h15A2.5 2.5 0 0 1 22 5.5v13a2.5 2.5 0 0 1-2.5 2.5h-15A2.5 2.5 0 0 1 2 18.5v-13Zm2.2-.5 7.8 6.24L19.8 5H4.2Zm15.8 1.68-7.35 5.88a1 1 0 0 1-1.3 0L4 6.68V18.5c0 .28.22.5.5.5h15a.5.5 0 0 0 .5-.5V6.68Z"/></svg>
-      </a>
-    </div>
-    <p>Designed &amp; built by Leandro Battistoni &middot; <span id="year"></span></p>
+  <footer class="site-footer" id="contact">
+    <ul class="text-links" aria-label="Contact links">
+      <li><a href="https://github.com/Leandro1302" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+      <li><a href="https://linkedin.com/in/leandro-battistoni" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+      <li><a href="mailto:leandrobattistoni@gmail.com">Email</a></li>
+    </ul>
   </footer>
-
-  <script src="assets/js/main.js"></script>
 </body>
 </html>

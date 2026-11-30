@@ -2,171 +2,92 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Projects — Leandro Battistoni</title>
-  <meta name="description" content="A closer look at projects by Leandro Battistoni, AI MSc student." />
-
-  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-
+  <meta name="description" content="Personal and hackathon projects by Leandro Battistoni in applied AI, natural language processing, and reinforcement learning." />
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg?v=2" />
+  <script src="assets/js/theme.js"></script>
   <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
 
-  <div class="bg-glow" aria-hidden="true"></div>
-  <div class="bg-grid" aria-hidden="true"></div>
-
-  <header class="navbar">
-    <a href="index.html" class="logo">LB<span class="dot">.</span></a>
-
-    <nav class="nav-links" id="nav-links">
-      <a href="index.html#about">About</a>
-      <a href="index.html#experience">Experience</a>
-      <a href="index.html#skills">Skills</a>
-      <a href="projects.html">Projects</a>
-      <a href="index.html#contact">Contact</a>
+  <header class="site-header" id="top">
+    <a class="site-name" href="index.html">Leandro Battistoni</a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="projects.html" aria-current="page">Projects</a></li>
+      </ul>
     </nav>
-
-    <a href="index.html#contact" class="btn btn-ghost nav-cta">Get in touch</a>
-
-    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
+    <button class="theme-toggle" type="button" hidden>Night mode</button>
   </header>
 
-  <main>
-    <!-- PAGE HEADER -->
-    <section class="section page-header" id="top">
-      <a href="index.html" class="back-link reveal">&larr; Back to home</a>
-      <h1 class="page-title reveal">Projects</h1>
-      <p class="page-subtitle reveal">
-        A selections of things I've built &mdash;
-        spanning NLP, AI Agents and Reinforcement Learning.
-      </p>
-    </section>
+  <main class="site-main content-page" id="main-content" tabindex="-1">
+    <header class="page-heading">
+      <h1>Projects</h1>
+      <p>These are few of the projects I've built across applied AI, natural language processing, and reinforcement learning. Project titles link to the source on GitHub.</p>
+    </header>
 
-    <!-- PROJECTS -->
-    <section class="section projects-page">
-      <div class="project-list">
-        <article class="project-box reveal">
-          <a class="project-github-link" href="https://github.com/Leandro1302/SixtSense" target="_blank" rel="noopener noreferrer" aria-label="Source code">
-            <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.39 7.86 10.91.57.1.79-.25.79-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.69-1.28-1.69-1.04-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.07.78 2.15 0 1.55-.01 2.8-.01 3.18 0 .3.21.66.8.55A10.51 10.51 0 0 0 23.5 12c0-6.35-5.15-11.5-11.5-11.5Z"/></svg>
-          </a>
-          <div class="project-image">
-            <img src="images/project1.png" alt="SixtSense logo" />
-          </div>
-          <div class="project-content">
-            <h4>SixtSense <span class="project-event">&mdash; HackaTUM 2025 (Sixt Challenge)</span></h4>
-            <p>A pre-check-in app that reduces Sixt counter queues by optimizing final car assignment before pickup. Customers log in with a booking ID and use an LLM + LangChain chatbot, ranked via a hybrid OpenAI + deterministic scoring function, updated in real time.</p>
-            <div class="pill-row small">
-              <span class="pill">Python</span>
-              <span class="pill">TypeScript</span>
-              <span class="pill">Node</span>
-              <span class="pill">LangChain</span>
-              <span class="pill">HTML</span>
-            </div>
-          </div>
-        </article>
+    <div class="entry-list project-list">
+      <article class="entry entry--with-image">
+        <img class="entry-image" src="images/project1.png" width="168" height="148" alt="SixtSense logo" />
+        <div class="entry-body">
+          <h2><a href="https://github.com/Leandro1302/SixtSense" target="_blank" rel="noopener noreferrer">SixtSense</a></h2>
+          <p class="meta">HackaTUM 2025 · Sixt Challenge</p>
+          <p>A pre-check-in app designed to reduce Sixt counter queues by assigning cars before pickup. Customers use a booking ID to start a LangChain chatbot that ranks car assignments in real time using an OpenAI model and deterministic scoring.</p>
+          <p class="technology">Python · TypeScript · Node · LangChain · HTML</p>
+        </div>
+      </article>
 
-        <article class="project-box reveal">
-          <a class="project-github-link" href="https://github.com/muzzaleeni/supplyx" target="_blank" rel="noopener noreferrer" aria-label="Source code">
-            <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.39 7.86 10.91.57.1.79-.25.79-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.69-1.28-1.69-1.04-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.07.78 2.15 0 1.55-.01 2.8-.01 3.18 0 .3.21.66.8.55A10.51 10.51 0 0 0 23.5 12c0-6.35-5.15-11.5-11.5-11.5Z"/></svg>
-          </a>
-          <div class="project-image">
-            <img src="images/project2.png" alt="SupplyX logo" />
-          </div>
-          <div class="project-content">
-            <h4>SupplyX <span class="project-event">&mdash; Munich AI Hackathon: {Tech: Europe}</span></h4>
-            <p>Automated supplier scouting to cut time by 40%: collect requirements &rarr; Weaviate similarity reuse (else EXA Websets research) &rarr; automated email outreach to identify the decision-maker and work email &rarr; store in Weaviate &rarr; send results to frontend.</p>
-            <div class="pill-row small">
-              <span class="pill">Python</span>
-              <span class="pill">C++</span>
-              <span class="pill">FastAPI</span>
-              <span class="pill">Weaviate</span>
-              <span class="pill">EXA API</span>
-              <span class="pill">TypeScript</span>
-            </div>
-          </div>
-        </article>
+      <article class="entry entry--with-image">
+        <img class="entry-image" src="images/project2.png" width="168" height="148" alt="SupplyX logo" />
+        <div class="entry-body">
+          <h2><a href="https://github.com/muzzaleeni/supplyx" target="_blank" rel="noopener noreferrer">SupplyX</a></h2>
+          <p class="meta">Munich AI Hackathon · {Tech: Europe}</p>
+          <p>Automated supplier scouting to cut scouting time by 40%. The app collects requirements, reuses similar results from Weaviate or runs a new search with EXA Websets, and uses automated outreach to identify decision-makers and their work emails. It stores the results in Weaviate and displays them in the app.</p>
+          <p class="technology">Python · C++ · FastAPI · Weaviate · EXA API · TypeScript</p>
+        </div>
+      </article>
 
-        <article class="project-box reveal">
-          <a class="project-github-link" href="https://github.com/Leandro1302/NLP-Assignments" target="_blank" rel="noopener noreferrer" aria-label="Source code">
-            <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.39 7.86 10.91.57.1.79-.25.79-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.69-1.28-1.69-1.04-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.07.78 2.15 0 1.55-.01 2.8-.01 3.18 0 .3.21.66.8.55A10.51 10.51 0 0 0 23.5 12c0-6.35-5.15-11.5-11.5-11.5Z"/></svg>
-          </a>
-          <div class="project-image">
-            <img src="images/project3.png" alt="NLP projects logo" />
-          </div>
-          <div class="project-content">
-            <h4>NLP Projects <span class="project-event">&mdash; Sexism Detection &amp; LLM Prompting</span></h4>
-            <p>Two NLP tasks. The first tackles sexism detection on EXIST 2023 Task 2, comparing CNN/LSTM baselines with GloVe embeddings against a twitter-roberta-base transformer. The second benchmarks LLaMA-3.1 and Mistral-0.3 on intent classification using zero-shot prompting.</p>
-            <div class="pill-row small">
-              <span class="pill">PyTorch</span>
-              <span class="pill">Hugging Face</span>
-	      <span class="pill">Transformers</span>
-              <span class="pill">Text Preprocessing</span>
-            </div>
-          </div>
-        </article>
+      <article class="entry entry--with-image">
+        <img class="entry-image" src="images/project3.png" width="168" height="148" alt="NLP Projects logo" />
+        <div class="entry-body">
+          <h2><a href="https://github.com/Leandro1302/NLP-Assignments" target="_blank" rel="noopener noreferrer">NLP Projects</a></h2>
+          <p class="meta">Sexism detection and LLM prompting</p>
+          <p>For EXIST 2023 Task 2, I compared CNN and LSTM baselines with GloVe embeddings against a Twitter RoBERTa model for sexism detection. I also benchmarked LLaMA 3.1 and Mistral 0.3 on zero-shot intent classification.</p>
+          <p class="technology">PyTorch · Hugging Face · Transformers · Text preprocessing</p>
+        </div>
+      </article>
 
-        <article class="project-box reveal">
-          <a class="project-github-link" href="https://github.com/Leandro1302/Stem-AI-Agent" target="_blank" rel="noopener noreferrer" aria-label="Source code">
-            <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.39 7.86 10.91.57.1.79-.25.79-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.69-1.28-1.69-1.04-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.07.78 2.15 0 1.55-.01 2.8-.01 3.18 0 .3.21.66.8.55A10.51 10.51 0 0 0 23.5 12c0-6.35-5.15-11.5-11.5-11.5Z"/></svg>
-          </a>
-          <div class="project-image">
-            <img src="images/project4.png" alt="Self-Specializing Stem Agent logo" />
-          </div>
-          <div class="project-content">
-            <h4>Self-Specializing Stem Agent</h4>
-            <p>A self-specializing AI agent that starts domain-agnostic and evolves through batched task episodes. It evaluates its own outputs, proposes evidence-based updates to its internal state, and matures from exploring to specialized. Pluggable LLM backend (OpenAI or local Ollama).</p>
-            <div class="pill-row small">
-              <span class="pill">AI Agents</span>
-              <span class="pill">Ollama</span>
-              <span class="pill">Prompt Engineering</span>
-              <span class="pill">Multi-Agent System</span>
-            </div>
-          </div>
-        </article>
+      <article class="entry entry--with-image">
+        <img class="entry-image" src="images/project4.png" width="168" height="148" alt="Self-Specializing Stem Agent logo" />
+        <div class="entry-body">
+          <h2><a href="https://github.com/Leandro1302/Stem-AI-Agent" target="_blank" rel="noopener noreferrer">Self-Specializing Stem Agent</a></h2>
+          <p>An AI agent that starts without a domain specialty and adapts over batches of tasks. It evaluates its own outputs and proposes evidence-based changes to its internal state as it moves from exploration to specialization. It supports OpenAI and local Ollama backends.</p>
+          <p class="technology">AI agents · Ollama · Prompt engineering · Multi-agent systems</p>
+        </div>
+      </article>
 
-        <article class="project-box reveal">
-          <a class="project-github-link" href="https://github.com/Leandro1302/Reinforcement-Learning" target="_blank" rel="noopener noreferrer" aria-label="Source code">
-            <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.39 7.86 10.91.57.1.79-.25.79-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.69-1.28-1.69-1.04-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.07.78 2.15 0 1.55-.01 2.8-.01 3.18 0 .3.21.66.8.55A10.51 10.51 0 0 0 23.5 12c0-6.35-5.15-11.5-11.5-11.5Z"/></svg>
-          </a>
-          <div class="project-image">
-            <img src="images/project5.png" alt="Reinforcement Learning Playground logo" />
-          </div>
-          <div class="project-content">
-            <h4>Reinforcement Learning Playground</h4>
-            <p>Implementations and explorations of core reinforcement learning algorithms, studying how intelligent agents learn optimal policies through interaction with their environment. Includes a multi-agent locomotion simulation (Ant Tournament) trained with policy gradients, multi-armed bandit exploration-exploitation strategies (ε-greedy, UCB, decaying epsilon), REINFORCE applied to CartPole, and the Easy21 environment comparing Monte Carlo Control, Q-Learning, TD(λ), and linear function approximation.</p>
-            <div class="pill-row small">
-              <span class="pill">Reinforcement Learning</span>
-              <span class="pill">Policy Gradients</span>
-              <span class="pill">Q-Learning</span>
-              <span class="pill">TD(λ)</span>
-            </div>
-          </div>
-        </article>
-      </div>
-    </section>
+      <article class="entry entry--with-image">
+        <img class="entry-image" src="images/project5.png" width="168" height="148" alt="Reinforcement Learning Playground logo" />
+        <div class="entry-body">
+          <h2><a href="https://github.com/Leandro1302/Reinforcement-Learning" target="_blank" rel="noopener noreferrer">Reinforcement Learning Playground</a></h2>
+          <p>Implementations of core reinforcement learning algorithms. I trained a multi-agent locomotion simulation (Ant Tournament) with policy gradients, compared ε-greedy, UCB, and decaying epsilon for multi-armed bandits, and applied REINFORCE to CartPole. In Easy21, I compared Monte Carlo control, Q-learning, TD(λ), and linear function approximation.</p>
+          <p class="technology">Reinforcement learning · Policy gradients · Q-learning · TD(λ)</p>
+        </div>
+      </article>
+    </div>
   </main>
 
-  <footer class="footer">
-    <div class="socials">
-      <a href="https://github.com/Leandro1302" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-        <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.39 7.86 10.91.57.1.79-.25.79-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.69-1.28-1.69-1.04-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.07.78 2.15 0 1.55-.01 2.8-.01 3.18 0 .3.21.66.8.55A10.51 10.51 0 0 0 23.5 12c0-6.35-5.15-11.5-11.5-11.5Z"/></svg>
-      </a>
-      <a href="https://linkedin.com/in/leandro-battistoni" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-        <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.03-1.85-3.03-1.86 0-2.15 1.45-2.15 2.94v5.66H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>
-      </a>
-      <a href="mailto:leandrobattistoni@gmail.com" aria-label="Email">
-        <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M2 5.5A2.5 2.5 0 0 1 4.5 3h15A2.5 2.5 0 0 1 22 5.5v13a2.5 2.5 0 0 1-2.5 2.5h-15A2.5 2.5 0 0 1 2 18.5v-13Zm2.2-.5 7.8 6.24L19.8 5H4.2Zm15.8 1.68-7.35 5.88a1 1 0 0 1-1.3 0L4 6.68V18.5c0 .28.22.5.5.5h15a.5.5 0 0 0 .5-.5V6.68Z"/></svg>
-      </a>
-    </div>
-    <p>Designed &amp; built by Leandro Battistoni &middot; <span id="year"></span></p>
+  <footer class="site-footer">
+    <ul class="text-links" aria-label="Contact links">
+      <li><a href="https://github.com/Leandro1302" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+      <li><a href="https://linkedin.com/in/leandro-battistoni" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+      <li><a href="mailto:leandrobattistoni@gmail.com">Email</a></li>
+    </ul>
   </footer>
-
-  <script src="assets/js/main.js"></script>
 </body>
 </html>
